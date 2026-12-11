@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <item android:drawable="@drawable/pet_skeleton_f0" android:duration="380" />
+    <item android:drawable="@drawable/pet_skeleton_f1" android:duration="360" />
+    <item android:drawable="@drawable/pet_skeleton_f2" android:duration="360" />
+    <item android:drawable="@drawable/pet_skeleton_f3" android:duration="400" />
+    <item android:drawable="@drawable/pet_skeleton_f4" android:duration="360" />
+    <item android:drawable="@drawable/pet_skeleton_f5" android:duration="360" />
+</animation-list>

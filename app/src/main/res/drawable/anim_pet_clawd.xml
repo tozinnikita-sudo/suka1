@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list xmlns:android="http://schemas.android.com/apk/res/android"
+    android:oneshot="false">
+    <item android:drawable="@drawable/pet_clawd_f0" android:duration="420" />
+    <item android:drawable="@drawable/pet_clawd_f1" android:duration="380" />
+    <item android:drawable="@drawable/pet_clawd_f2" android:duration="420" />
+    <item android:drawable="@drawable/pet_clawd_f3" android:duration="380" />
+    <item android:drawable="@drawable/pet_clawd_f4" android:duration="90" />
+    <item android:drawable="@drawable/pet_clawd_f5" android:duration="130" />
+    <item android:drawable="@drawable/pet_clawd_f6" android:duration="90" />
+    <item android:drawable="@drawable/pet_clawd_f0" android:duration="400" />
+    <item android:drawable="@drawable/pet_clawd_f1" android:duration="380" />
+    <item android:drawable="@drawable/pet_clawd_f7" android:duration="350" />
+    <item android:drawable="@drawable/pet_clawd_f3" android:duration="380" />
+</animation-list>

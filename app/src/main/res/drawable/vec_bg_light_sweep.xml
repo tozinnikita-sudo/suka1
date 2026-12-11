@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="180dp"
+    android:viewportWidth="400"
+    android:viewportHeight="180">
+    <clip-path android:pathData="M26,0 L374,0 Q400,0 400,26 L400,154 Q400,180 374,180 L26,180 Q0,180 0,154 L0,26 Q0,0 26,0 Z" />
+    <group android:name="light_beam">
+        <path
+            android:fillColor="#14FFFFFF"
+            android:pathData="M-110,0 L40,0 L-20,180 L-170,180 Z" />
+        <path
+            android:fillColor="#26FFFFFF"
+            android:pathData="M-65,0 L-5,0 L-65,180 L-125,180 Z" />
+        <path
+            android:fillColor="#36FFFFFF"
+            android:pathData="M-42,0 L-28,0 L-88,180 L-102,180 Z" />
+    </group>
+</vector>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="180dp"
+    android:viewportWidth="400"
+    android:viewportHeight="180">
+    <clip-path android:pathData="M26,0 L374,0 Q400,0 400,26 L400,154 Q400,180 374,180 L26,180 Q0,180 0,154 L0,26 Q0,0 26,0 Z" />
+    <group android:name="aurora_glow_1">
+        <path
+            android:fillColor="#264A8BFF"
+            android:pathData="M80,90 m-110,0 a110,75 0 1,0 220,0 a110,75 0 1,0 -220,0" />
+    </group>
+    <group android:name="aurora_glow_2">
+        <path
+            android:fillColor="#249B59FF"
+            android:pathData="M310,110 m-115,0 a115,80 0 1,0 230,0 a115,80 0 1,0 -230,0" />
+    </group>
+</vector>
